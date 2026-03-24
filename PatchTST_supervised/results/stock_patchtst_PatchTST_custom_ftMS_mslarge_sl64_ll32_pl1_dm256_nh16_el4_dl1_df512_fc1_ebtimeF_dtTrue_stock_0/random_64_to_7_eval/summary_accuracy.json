@@ -1,0 +1,44 @@
+{
+  "config": {
+    "seq_len": 64,
+    "pred_len": 1,
+    "groups": 16,
+    "acc_definition": {
+      "prob": "1 - abs(pred-true)",
+      "others": "1 - abs_err / max(abs(true), eps)",
+      "eps": 1e-06
+    }
+  },
+  "targets": {
+    "prob": {
+      "mean_acc": 0.8874547948362306,
+      "median_acc": 0.9280709661543369,
+      "hit_rate_acc_ge_threshold": 0.75,
+      "mean_abs_err": 0.11254520516376942,
+      "rmse": 0.14688909437107486,
+      "bin_acc": 0.875
+    },
+    "amplitude": {
+      "mean_acc": 0.5471036091428281,
+      "median_acc": 0.7894391836895165,
+      "hit_rate_acc_ge_threshold": 0.5,
+      "mean_abs_err": 0.013451331411488354,
+      "rmse": 0.017970720488289644,
+      "dir_acc": 0.9375
+    },
+    "volume_7d_avg": {
+      "mean_acc": 0.9651600732002104,
+      "median_acc": 0.974275919960975,
+      "hit_rate_acc_ge_threshold": 1.0,
+      "mean_abs_err": 73005828.0,
+      "rmse": 122592716.89865978
+    }
+  },
+  "overall": {
+    "total_mean_acc": 0.7999061590597564,
+    "total_median_acc": 0.9204663596683409,
+    "total_hit_rate_acc_ge_threshold": 0.75,
+    "acc_threshold": 0.8,
+    "rows": 16
+  }
+}
